@@ -1,0 +1,36 @@
+# secrets
+.env
+.env.local
+.env.*.local
+
+# node / next
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# local sqlite (dev DB)
+*.db
+*.db-shm
+*.db-wal
+
+# build / dist
+dist/
+build/
+coverage/
+
+# editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
